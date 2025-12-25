@@ -3,8 +3,6 @@
 Dashboard for exploring SpaceX launch history. Built as a technical assessment
 for Finsphera.
 
-**Live Demo**: [Pending deployment URL] **Repository**: [GitHub URL]
-
 ---
 
 ## 1. Architecture & Tech Stack
